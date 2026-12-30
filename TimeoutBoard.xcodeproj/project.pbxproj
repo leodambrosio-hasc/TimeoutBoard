@@ -1,0 +1,396 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1354C68C8C877A7BE90AE3FB /* PlayEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4981E86C96E5E1D3261D52C1 /* PlayEditorView.swift */; };
+		32CC0976A9236A95FE5AFE2F /* BoardState.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC6928B2337FCE80B0DE4913 /* BoardState.swift */; };
+		3891288E63EC3B7D799C24DD /* PracticePlanModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E1B4948AE21568970560A2E /* PracticePlanModel.swift */; };
+		5C6D0DAC724995E452DB02A6 /* FloatingToolPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8427E8675C8A620006A6A0D9 /* FloatingToolPalette.swift */; };
+		622351A86947C97A83BD1C8C /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E56055EBE1A566A49739522 /* RootTabView.swift */; };
+		686A3F9EB00339CF3ACC7A96 /* BoardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5501CCBFC1BEA00C7D588907 /* BoardViewModel.swift */; };
+		78F07CD8B64BDBC38D1410C9 /* TacticalStrokeRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06D8B7B6FA7001BDB3DDA34D /* TacticalStrokeRenderer.swift */; };
+		79A8712621489FDE9383ABBD /* CourtTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19619E0935182A473E8AAD25 /* CourtTypes.swift */; };
+		7CA12DBE25917132B504A5F7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8817DDE37F652E610F1ADBBD /* Assets.xcassets */; };
+		81A87991F5D4F37694BE83A8 /* PlaybookListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B36632D0B480EF3822CD6692 /* PlaybookListView.swift */; };
+		8779DF7ECAE29ACAD56C482F /* TimeoutBoardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49774D302EC5EA9E96370F30 /* TimeoutBoardApp.swift */; };
+		914CBADB61519DBF5101D813 /* StarterData.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8A2A01BCB753B0E8904E180 /* StarterData.swift */; };
+		92245CFB909214B4C4319B4B /* PracticeListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC19039F9A63E745E159AB64 /* PracticeListView.swift */; };
+		A9B28DBFD617F65D89D762AF /* InteractiveBoardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEB2C1AFC23726DA17D23714 /* InteractiveBoardView.swift */; };
+		E164BF9819F1B8A7B0FE820B /* PlayModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC31118C9A7F98A4D271C4B7 /* PlayModel.swift */; };
+		E3DD3DF87454D088F40EC848 /* BasketballCourtView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 729DEBD330E25BF4231BF43C /* BasketballCourtView.swift */; };
+		F148B0EBE34DEE4D7DA6DD24 /* PracticeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ABB159444502C301A0DC78C /* PracticeDetailView.swift */; };
+		F9E60C1E53F9DECB938F94AB /* TimeoutBoardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB8CC4E062021F4F0B4F11FA /* TimeoutBoardView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		06D8B7B6FA7001BDB3DDA34D /* TacticalStrokeRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TacticalStrokeRenderer.swift; sourceTree = "<group>"; };
+		19619E0935182A473E8AAD25 /* CourtTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourtTypes.swift; sourceTree = "<group>"; };
+		2F62BDF34B2151C196BB177C /* TimeoutBoard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TimeoutBoard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		49774D302EC5EA9E96370F30 /* TimeoutBoardApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeoutBoardApp.swift; sourceTree = "<group>"; };
+		4981E86C96E5E1D3261D52C1 /* PlayEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayEditorView.swift; sourceTree = "<group>"; };
+		4E56055EBE1A566A49739522 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		5501CCBFC1BEA00C7D588907 /* BoardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardViewModel.swift; sourceTree = "<group>"; };
+		6E1B4948AE21568970560A2E /* PracticePlanModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticePlanModel.swift; sourceTree = "<group>"; };
+		729DEBD330E25BF4231BF43C /* BasketballCourtView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BasketballCourtView.swift; sourceTree = "<group>"; };
+		7ABB159444502C301A0DC78C /* PracticeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeDetailView.swift; sourceTree = "<group>"; };
+		8427E8675C8A620006A6A0D9 /* FloatingToolPalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingToolPalette.swift; sourceTree = "<group>"; };
+		8817DDE37F652E610F1ADBBD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B068D5604F1F78BF703C8D6A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B36632D0B480EF3822CD6692 /* PlaybookListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybookListView.swift; sourceTree = "<group>"; };
+		CC19039F9A63E745E159AB64 /* PracticeListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeListView.swift; sourceTree = "<group>"; };
+		CC6928B2337FCE80B0DE4913 /* BoardState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardState.swift; sourceTree = "<group>"; };
+		D8A2A01BCB753B0E8904E180 /* StarterData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarterData.swift; sourceTree = "<group>"; };
+		DC31118C9A7F98A4D271C4B7 /* PlayModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayModel.swift; sourceTree = "<group>"; };
+		DEB2C1AFC23726DA17D23714 /* InteractiveBoardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InteractiveBoardView.swift; sourceTree = "<group>"; };
+		EB8CC4E062021F4F0B4F11FA /* TimeoutBoardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeoutBoardView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FCD44030EB233855E1EC5C28 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		004F622BE0FAB082D23F6E19 /* Playbook */ = {
+			isa = PBXGroup;
+			children = (
+				B36632D0B480EF3822CD6692 /* PlaybookListView.swift */,
+				4981E86C96E5E1D3261D52C1 /* PlayEditorView.swift */,
+			);
+			path = Playbook;
+			sourceTree = "<group>";
+		};
+		33206A41564937C22A7B993E /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				5501CCBFC1BEA00C7D588907 /* BoardViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		522C9E1FD130F7880774B5A6 = {
+			isa = PBXGroup;
+			children = (
+				6D4B34995F63616BD6E04204 /* TimeoutBoard */,
+				A67B47BFD9CD2EB52C6E5277 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6D4B34995F63616BD6E04204 /* TimeoutBoard */ = {
+			isa = PBXGroup;
+			children = (
+				49774D302EC5EA9E96370F30 /* TimeoutBoardApp.swift */,
+				8AAEE1DFF31FB1FD03FD607C /* Models */,
+				33206A41564937C22A7B993E /* ViewModels */,
+				D2EBED936E8CD3EAD5DB7398 /* Views */,
+				84F793604D3DD201CD6EA6D3 /* Resources */,
+			);
+			path = TimeoutBoard;
+			sourceTree = "<group>";
+		};
+		84F793604D3DD201CD6EA6D3 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8817DDE37F652E610F1ADBBD /* Assets.xcassets */,
+				B068D5604F1F78BF703C8D6A /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		8AAEE1DFF31FB1FD03FD607C /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				19619E0935182A473E8AAD25 /* CourtTypes.swift */,
+				CC6928B2337FCE80B0DE4913 /* BoardState.swift */,
+				DC31118C9A7F98A4D271C4B7 /* PlayModel.swift */,
+				6E1B4948AE21568970560A2E /* PracticePlanModel.swift */,
+				D8A2A01BCB753B0E8904E180 /* StarterData.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A67B47BFD9CD2EB52C6E5277 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2F62BDF34B2151C196BB177C /* TimeoutBoard.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B61B009E00BED8969DB8A97E /* Court */ = {
+			isa = PBXGroup;
+			children = (
+				729DEBD330E25BF4231BF43C /* BasketballCourtView.swift */,
+				06D8B7B6FA7001BDB3DDA34D /* TacticalStrokeRenderer.swift */,
+				DEB2C1AFC23726DA17D23714 /* InteractiveBoardView.swift */,
+				8427E8675C8A620006A6A0D9 /* FloatingToolPalette.swift */,
+			);
+			path = Court;
+			sourceTree = "<group>";
+		};
+		B93C33DCCE6DCCAA79B08781 /* Practice */ = {
+			isa = PBXGroup;
+			children = (
+				CC19039F9A63E745E159AB64 /* PracticeListView.swift */,
+				7ABB159444502C301A0DC78C /* PracticeDetailView.swift */,
+			);
+			path = Practice;
+			sourceTree = "<group>";
+		};
+		D2EBED936E8CD3EAD5DB7398 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				4E56055EBE1A566A49739522 /* RootTabView.swift */,
+				B61B009E00BED8969DB8A97E /* Court */,
+				FBD1F2EB1FE606DF3CCB518D /* Timeout */,
+				004F622BE0FAB082D23F6E19 /* Playbook */,
+				B93C33DCCE6DCCAA79B08781 /* Practice */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		FBD1F2EB1FE606DF3CCB518D /* Timeout */ = {
+			isa = PBXGroup;
+			children = (
+				EB8CC4E062021F4F0B4F11FA /* TimeoutBoardView.swift */,
+			);
+			path = Timeout;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4FB5DB7489F3FD671FBED05A /* TimeoutBoard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 86CD99AEC685A64790680689 /* Build configuration list for PBXNativeTarget "TimeoutBoard" */;
+			buildPhases = (
+				0153B74EFC2B4600688CD13B /* Sources */,
+				FCD44030EB233855E1EC5C28 /* Frameworks */,
+				4469532F2E324C54124CCF9E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TimeoutBoard;
+			productName = TimeoutBoard;
+			productReference = 2F62BDF34B2151C196BB177C /* TimeoutBoard.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		23AF62B1E40E50F4EAC2058B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					4FB5DB7489F3FD671FBED05A = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 36AEBB8F2FFD4280129411BE /* Build configuration list for PBXProject "TimeoutBoard" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 522C9E1FD130F7880774B5A6;
+			productRefGroup = A67B47BFD9CD2EB52C6E5277 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4FB5DB7489F3FD671FBED05A /* TimeoutBoard */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4469532F2E324C54124CCF9E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7CA12DBE25917132B504A5F7 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0153B74EFC2B4600688CD13B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8779DF7ECAE29ACAD56C482F /* TimeoutBoardApp.swift in Sources */,
+				79A8712621489FDE9383ABBD /* CourtTypes.swift in Sources */,
+				32CC0976A9236A95FE5AFE2F /* BoardState.swift in Sources */,
+				E164BF9819F1B8A7B0FE820B /* PlayModel.swift in Sources */,
+				3891288E63EC3B7D799C24DD /* PracticePlanModel.swift in Sources */,
+				914CBADB61519DBF5101D813 /* StarterData.swift in Sources */,
+				686A3F9EB00339CF3ACC7A96 /* BoardViewModel.swift in Sources */,
+				622351A86947C97A83BD1C8C /* RootTabView.swift in Sources */,
+				E3DD3DF87454D088F40EC848 /* BasketballCourtView.swift in Sources */,
+				78F07CD8B64BDBC38D1410C9 /* TacticalStrokeRenderer.swift in Sources */,
+				A9B28DBFD617F65D89D762AF /* InteractiveBoardView.swift in Sources */,
+				5C6D0DAC724995E452DB02A6 /* FloatingToolPalette.swift in Sources */,
+				F9E60C1E53F9DECB938F94AB /* TimeoutBoardView.swift in Sources */,
+				81A87991F5D4F37694BE83A8 /* PlaybookListView.swift in Sources */,
+				1354C68C8C877A7BE90AE3FB /* PlayEditorView.swift in Sources */,
+				92245CFB909214B4C4319B4B /* PracticeListView.swift in Sources */,
+				F148B0EBE34DEE4D7DA6DD24 /* PracticeDetailView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2B02340577E6FAAF556FEF05 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		898D7D92C4EC93D08DA268FA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TimeoutBoard/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Timeout Board";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leonardodambrosio.TimeoutBoard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A2BA5F1B6A7FB6812DAE6B5F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TimeoutBoard/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Timeout Board";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leonardodambrosio.TimeoutBoard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EB6DAB13B59FA0E77A6FEEFB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		36AEBB8F2FFD4280129411BE /* Build configuration list for PBXProject "TimeoutBoard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EB6DAB13B59FA0E77A6FEEFB /* Debug */,
+				2B02340577E6FAAF556FEF05 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		86CD99AEC685A64790680689 /* Build configuration list for PBXNativeTarget "TimeoutBoard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2BA5F1B6A7FB6812DAE6B5F /* Debug */,
+				898D7D92C4EC93D08DA268FA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 23AF62B1E40E50F4EAC2058B /* Project object */;
+}
